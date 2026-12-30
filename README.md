@@ -33,7 +33,6 @@ I used Power BI for initial exploration and Python to standardize dates, governo
 | [Jupyter notebook](./Syria_t5.ipynb) | Data preparation and analysis in Python |
 | [Power BI file](./syria.pbix) | Download and open in Power BI Desktop |
 | [UCDP data](https://drive.google.com/file/d/1JVKYM79yNt_Hwx1A0tpV-CLzqLf_SndO/view?usp=drive_link) | Project dataset on Google Drive |
-| [Repository PDF](./صوت%20الضحايا.pdf) | PDF stored with the original project files |
 
 ### Python setup
 
